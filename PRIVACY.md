@@ -3,6 +3,9 @@
 boca has no server, collects no analytics and sends nothing to its author.
 It talks only to the three public Nostr relays named in its README.
 
+boca's website, iguigova.github.io/boca, is not the extension: it counts
+its visits with Google Analytics, which sets cookies.
+
 ## What leaves your computer
 
 - **The address of the page the side panel shows**, without its
