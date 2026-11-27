@@ -43,7 +43,9 @@ What leaves your computer, and what does not, is stated in
 
 ## Install
 
-Build it and load it unpacked:
+Add it from the
+[Chrome Web Store](https://chromewebstore.google.com/detail/imkplfflfofmmhdnjkneamacecnklinb),
+or build it and load it unpacked:
 
 ```sh
 npm ci
