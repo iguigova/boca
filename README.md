@@ -6,6 +6,8 @@ Comments on any web page, in a Chrome side panel. There is no boca server
 and no account: comments live on public Nostr relays, and anyone with a
 Nostr client can read and answer them.
 
+Live at [iguigova.github.io/boca](https://iguigova.github.io/boca/).
+
 ## How it works
 
 Click the boca button and the side panel opens beside the page. It shows
@@ -41,7 +43,7 @@ the comments on that page and follows you as you switch tabs.
 What leaves your computer, and what does not, is stated in
 [PRIVACY.md](PRIVACY.md).
 
-## Install
+## Use it
 
 Add it from the
 [Chrome Web Store](https://chromewebstore.google.com/detail/imkplfflfofmmhdnjkneamacecnklinb),
