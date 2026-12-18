@@ -1,3 +1,10 @@
 node_modules/
 dist/
 boca.zip
+
+# Secrets never enter git.
+.secrets/
+.env
+.env.*
+.ssh/
+!.env.example
