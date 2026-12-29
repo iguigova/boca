@@ -4,8 +4,7 @@
 main { padding: 16px; }
 main > header { display: block; margin-bottom: 12px; }
 h1 { font-size: 24px; }
-section > h2 { font-size: 13px; font-weight: 400; color: var(--link);
-  margin: 24px 0 6px; padding-bottom: 3px; border-bottom: 1px solid var(--hair); }
+section > h2 { margin: 24px 0 6px; }
 section { display: block; margin: 0; }
 #page { overflow-wrap: anywhere; font-size: 13px; }
 #status, #identity { color: var(--muted); font-size: 13px; margin: 0; }
@@ -19,12 +18,7 @@ article header { border: 0; padding: 0; margin: 0; display: block;
 .text { white-space: pre-wrap; overflow-wrap: anywhere; margin: 4px 0; }
 .controls { display: flex; flex-wrap: wrap; gap: 8px; }
 
-button { font: inherit; font-size: 13px; color: var(--link); background: none;
-  border: 1px solid var(--hair); border-radius: 4px; padding: 0 12px;
-  min-height: 44px; cursor: pointer; }
-button:hover { border-color: var(--link); }
-button[type="submit"] { color: var(--bg); background: var(--link);
-  border-color: var(--link); }
+button { font-size: 13px; }
 
 form { margin-top: 16px; display: grid; gap: 6px; }
 label { font-size: 13px; }
