@@ -7,16 +7,19 @@
 <meta name="description" content="Comments on any web page, in a Chrome side panel, carried by public Nostr relays: no server, no account, nothing to sign up for.">
 <link rel="icon" href="static/icons/boca32.png">
 <link rel="stylesheet" href="../brand.css">
+<link rel="stylesheet" href="../dks/picture.css">
 <script src="../brand.js"></script>
 <script src="../analytics.js"></script>
+<script src="../dks/picture.js" defer></script>
 <style>
   header { justify-content: flex-start; align-items: center; gap: 16px; }
   header img { width: 64px; height: 64px; padding: 4px; border-radius: 50%;
     background: light-dark(transparent, var(--ink)); }
+  .panel { border: 1px solid var(--hair); }
 </style>
 </head>
 <body>
-<div class="wrap">
+<div class="wrap spread">
   <header>
     <img src="static/icons/boca128.png" alt="">
     <div>
@@ -26,46 +29,37 @@
   </header>
 
   <main>
-    <section>
-      <h2>What it is</h2>
-      <div>
-        <p>Comments on any web page, in a Chrome side panel. Open it on a
-          page and you see what people said about that page, and you can
-          answer.</p>
-        <p>There is no boca server and no account. Comments live on public
-          Nostr relays, so anyone with a Nostr client can read and answer
-          them too.</p>
-      </div>
-    </section>
+    <figure class="stage paper" style="--ratio:1.4" aria-label="The boca panel, with its parts labelled">
+      <div class="object" style="--x:31%; --y:4%; --w:38%"><img class="panel cut" src="panel.webp" alt="The boca panel open on its own page, with a comment typed and not yet posted" width="760" height="1140"></div>
+      <ol class="labels">
+        <li class="left" style="--x:28%; --y:10%; --w:25%" data-at="32.4 12.0"><b>The page</b> <i>whichever one you have open, by its address</i></li>
+        <li class="left" style="--x:28%; --y:38%; --w:25%" data-at="32.4 34.7"><b>Your comment</b> <i>goes nowhere until you post it</i></li>
+        <li class="left" style="--x:28%; --y:74%; --w:25%" data-at="32.4 78.8"><b>Your key</b> <i>made in your browser, and yours to back up</i></li>
+        <li class="right" style="--x:72%; --y:20%; --w:25%" data-at="40.4 19.1"><b>What people said</b> <i>read from public relays, about this page</i></li>
+        <li class="right" style="--x:72%; --y:45%; --w:25%" data-at="67.8 46.3"><b>Your name here</b> <i>a short form of your key, since there is no account</i></li>
+        <li class="right" style="--x:72%; --y:66%; --w:25%" data-at="43.2 69.7"><b>Muted authors</b> <i>stay muted on your other devices too</i></li>
+      </ol>
+    </figure>
+
+    <div class="support">
+      <section>
+        <h2>Say it beside the page</h2>
+        <p>Open the panel on any web page. You see what people said about it, and you can answer.</p>
+      </section>
+      <section>
+        <h2>Get it</h2>
+        <p>Add it to Chrome 123 or later from the <a href="https://chromewebstore.google.com/detail/imkplfflfofmmhdnjkneamacecnklinb">Chrome Web Store</a>, or <a href="https://github.com/iguigova/boca#use-it">build it from source</a>.</p>
+      </section>
+    </div>
 
     <section>
       <h2>How it works</h2>
-      <div>
-        <ul>
-          <li>A page is its address, without the <code>#fragment</code>.</li>
-          <li>A comment is a standard Nostr web comment, so other apps that
-            write them show up in boca, and boca's show up in them.</li>
-          <li>Your key is made in the browser the first time you open the
-            panel. It signs your comments, and you can back it up or use a
-            signer extension instead.</li>
-          <li>Muting an author follows your key to other devices and other
-            Nostr apps.</li>
-        </ul>
-        <p>The <a href="https://github.com/iguigova/boca#readme">README</a>
-          has the details and the limits, and
-          <a href="https://github.com/iguigova/boca/blob/main/PRIVACY.md">PRIVACY.md</a>
-          says what leaves your computer.</p>
-      </div>
-    </section>
-
-    <section>
-      <h2>Try it</h2>
-      <div>
-        <p>Add it to Chrome 123 or later from the
-          <a href="https://chromewebstore.google.com/detail/imkplfflfofmmhdnjkneamacecnklinb">Chrome Web Store</a>,
-          or build it from source, as the
-          <a href="https://github.com/iguigova/boca#use-it">install steps</a>
-          say.</p>
+      <div class="captions">
+        <div><h3>No server, no account</h3><p>Comments live on public Nostr relays. There is no boca server to sign up to, or to go away.</p></div>
+        <div><h3>Open both ways</h3><p>A comment is a standard Nostr web comment, so other apps show boca’s, and boca shows theirs.</p></div>
+        <div><h3>A page is its address</h3><p>Without the part after <code>#</code>, so everyone on the page meets in one place.</p></div>
+        <div><h3>Your key signs for you</h3><p>You can use a signer extension instead of the key boca makes.</p></div>
+        <div><h3>What leaves your computer</h3><p><a href="https://github.com/iguigova/boca/blob/main/PRIVACY.md">PRIVACY.md</a> says, and the <a href="https://github.com/iguigova/boca#readme">README</a> has the limits.</p></div>
       </div>
     </section>
   </main>
